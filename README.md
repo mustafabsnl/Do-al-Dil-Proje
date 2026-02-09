@@ -11,7 +11,6 @@ Türkçe metinler üzerinde çeşitli doğal dil işleme tekniklerini uygulayan 
 - [Veri Temsil Yöntemleri](#-veri-temsil-yöntemleri)
 - [Ekran Görüntüleri](#-ekran-görüntüleri)
 - [Katkıda Bulunma](#-katkıda-bulunma)
-- [Lisans](#-lisans)
 
 ## ✨ Özellikler
 
@@ -224,9 +223,6 @@ Katkılarınızı memnuniyetle karşılıyoruz! Katkıda bulunmak için:
 - [ ] Kelime bulutu görselleştirmesi
 - [ ] İstatistiksel grafikler ve analizler
 
-## 📄 Lisans
-
-Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
 
 ## 👨‍💻 Geliştirici
 
